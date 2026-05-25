@@ -1,0 +1,52 @@
+{
+  "name": "@influenceflow/mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server for the InfluenceFlow B2CC API — search creators, manage campaigns, and analyze performance through AI assistants",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "influenceflow-mcp-server": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs --dts --clean",
+    "dev": "tsup src/index.ts --format cjs --dts --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/srgirsky/InfluenceFlow"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "influencer",
+    "marketing",
+    "api",
+    "creator",
+    "campaign",
+    "influenceflow",
+    "ai-tools"
+  ],
+  "author": "InfluenceFlow <support@influenceflow.co>",
+  "license": "MIT",
+  "homepage": "https://influenceflow.co",
+  "bugs": {
+    "url": "https://github.com/srgirsky/InfluenceFlow/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  }
+}
