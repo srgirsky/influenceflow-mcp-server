@@ -8,14 +8,14 @@
  * tracking analytics, and more through natural language.
  *
  * Usage:
- *   INFLUENCEFLOW_API_KEY=if_live_xxx npx @influenceflow/mcp-server
+ *   INFLUENCEFLOW_API_KEY=if_live_xxx npx @influencefloworg/mcp-server
  *
  * Or configure in your MCP client (Claude Desktop, Cursor, VS Code, etc.):
  *   {
  *     "mcpServers": {
  *       "influenceflow": {
  *         "command": "npx",
- *         "args": ["-y", "@influenceflow/mcp-server"],
+ *         "args": ["-y", "@influencefloworg/mcp-server"],
  *         "env": { "INFLUENCEFLOW_API_KEY": "if_live_your_key_here" }
  *       }
  *     }

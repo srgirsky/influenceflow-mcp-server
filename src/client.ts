@@ -43,7 +43,7 @@ export class InfluenceFlowClient {
         headers: {
           Authorization: `Bearer ${this.apiKey}`,
           Accept: "application/json",
-          "User-Agent": "@influenceflow/mcp-server/0.1.0",
+          "User-Agent": "@influencefloworg/mcp-server/0.1.0",
         },
         signal: controller.signal,
       });

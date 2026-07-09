@@ -1,5 +1,5 @@
 {
-  "name": "@influenceflow/mcp-server",
+  "name": "@influencefloworg/mcp-server",
   "version": "0.1.0",
   "description": "MCP server for the InfluenceFlow B2CC API — search creators, manage campaigns, and analyze performance through AI assistants",
   "main": "dist/index.js",

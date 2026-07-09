@@ -28,7 +28,7 @@ Add the server to your MCP client configuration.
   "mcpServers": {
     "influenceflow": {
       "command": "npx",
-      "args": ["-y", "@influenceflow/mcp-server"],
+      "args": ["-y", "@influencefloworg/mcp-server"],
       "env": {
         "INFLUENCEFLOW_API_KEY": "if_live_your_key_here"
       }
@@ -44,7 +44,7 @@ Add the server to your MCP client configuration.
   "mcpServers": {
     "influenceflow": {
       "command": "npx",
-      "args": ["-y", "@influenceflow/mcp-server"],
+      "args": ["-y", "@influencefloworg/mcp-server"],
       "env": {
         "INFLUENCEFLOW_API_KEY": "if_live_your_key_here"
       }
@@ -60,7 +60,7 @@ Add the server to your MCP client configuration.
   "servers": {
     "influenceflow": {
       "command": "npx",
-      "args": ["-y", "@influenceflow/mcp-server"],
+      "args": ["-y", "@influencefloworg/mcp-server"],
       "env": {
         "INFLUENCEFLOW_API_KEY": "if_live_your_key_here"
       }
@@ -76,7 +76,7 @@ Add the server to your MCP client configuration.
   "mcpServers": {
     "influenceflow": {
       "command": "npx",
-      "args": ["-y", "@influenceflow/mcp-server"],
+      "args": ["-y", "@influencefloworg/mcp-server"],
       "env": {
         "INFLUENCEFLOW_API_KEY": "if_live_your_key_here"
       }
